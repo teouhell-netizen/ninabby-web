@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Nina 🤍</title>
+  <title>Nina 🤍 · Lifestyle &amp; Community</title>
+  <meta name="description" content="Offizielle Profilseite von Nina — Eindrücke aus dem Alltag, Autos, Roadtrips und direkter Community-Austausch." />
+  <meta property="og:title" content="Nina · Alltag, Autos &amp; Community" />
+  <meta property="og:description" content="20 · Eindrücke aus meinem Alltag, meine Begeisterung für Autos und ehrliche Gespräche." />
+  <meta property="og:image" content="https://ninabby.com/avatar.jpg" />
+  <meta property="og:url" content="https://ninabby.com/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="de_DE" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤍</text></svg>" />
 
   <script>
     // ============================================================
@@ -23,6 +31,8 @@
       de4: "Moin Nina 👋",
       default: "Hallo 💕"
     };
+
+    // Telegram handle (update here once new Telegram @username is set)
     const TG_USERNAME = "ninaakrapovic";
 
     if (META_PIXEL_ID) {
@@ -59,12 +69,12 @@
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      padding: max(32px, env(safe-area-inset-top)) 20px max(20px, env(safe-area-inset-bottom));
+      padding: max(28px, env(safe-area-inset-top)) 20px max(18px, env(safe-area-inset-bottom));
       text-align: center;
       -webkit-font-smoothing: antialiased;
     }
     .card {
-      max-width: 350px;
+      max-width: 360px;
       width: 100%;
       margin: auto 0;
       display: flex;
@@ -73,7 +83,7 @@
     }
     .avatar-wrap {
       position: relative;
-      margin-bottom: 16px;
+      margin-bottom: 15px;
     }
     .avatar {
       width: 140px;
@@ -110,7 +120,7 @@
       border: 1px solid rgba(34, 197, 94, 0.25);
       padding: 4px 11px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 11px;
     }
     .status-pill-dot {
       width: 7px;
@@ -121,8 +131,23 @@
     .bio {
       font-size: 14.5px;
       line-height: 1.45;
-      color: #b5b5ba;
-      margin-bottom: 26px;
+      color: #c2c2c8;
+      margin-bottom: 13px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 22px;
+    }
+    .tag {
+      font-size: 12px;
+      color: #a1a1aa;
+      background: #18181b;
+      border: 1px solid #27272a;
+      padding: 4px 10px;
+      border-radius: 999px;
     }
     .actions {
       width: 100%;
@@ -161,63 +186,39 @@
       font-size: 12.5px;
       color: rgba(255, 255, 255, 0.84);
     }
+    .about-note {
+      margin-top: 18px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #787880;
+      max-width: 330px;
+    }
     footer {
       font-size: 12px;
       color: #6b6b70;
-      margin-top: 24px;
+      margin-top: 22px;
+      line-height: 1.6;
     }
     footer a {
-      color: #6b6b70;
+      color: #7d7d84;
       text-decoration: none;
-      cursor: pointer;
       margin: 0 4px;
     }
     footer a:hover {
-      color: #9e9ea4;
+      color: #b0b0b8;
+      text-decoration: underline;
     }
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.75);
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 50;
-    }
-    .modal-content {
-      background: #1b1b1e;
-      border: 1px solid #2c2c30;
-      border-radius: 14px;
-      max-width: 380px;
-      width: 100%;
-      padding: 20px;
-      text-align: left;
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: #c8c8cd;
-    }
-    .modal-content h2 {
-      color: #ffffff;
-      font-size: 16px;
-      margin-bottom: 10px;
-    }
-    .close-btn {
-      margin-top: 16px;
-      background: #2f2f35;
-      color: #ffffff;
-      border: none;
-      padding: 8px 16px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 13px;
+    .cookie-line {
+      font-size: 11px;
+      color: #57575c;
+      margin-top: 4px;
     }
   </style>
 </head>
 <body>
   <main class="card">
     <div class="avatar-wrap">
-      <img src="/avatar.jpg?v=2" alt="Nina" class="avatar" />
+      <img src="/avatar.jpg?v=2" alt="Nina Profilbild" class="avatar" width="140" height="140" />
       <span class="online-dot" aria-hidden="true"></span>
     </div>
 
@@ -227,6 +228,12 @@
       <span>Gerade aktiv</span>
     </div>
     <p class="bio">20 · Alltag, Autos &amp; ehrliche Gespräche</p>
+
+    <div class="tags" aria-label="Themen">
+      <span class="tag">🚗 Autos &amp; Trips</span>
+      <span class="tag">☕ Alltag &amp; Lifestyle</span>
+      <span class="tag">💬 Community</span>
+    </div>
 
     <div class="actions">
       <a
@@ -239,21 +246,20 @@
         <span class="btn-sub">Antwortet meistens in wenigen Minuten</span>
       </a>
     </div>
+
+    <p class="about-note">
+      Hey, ich bin Nina! Hier teile ich Eindrücke aus meinem Alltag, meine Begeisterung für Autos und tausche mich direkt mit meiner Community auf Telegram aus.
+    </p>
   </main>
 
   <footer>
-    <a onclick="openModal('privacy')">Datenschutz</a> •
-    <a onclick="openModal('terms')">Nutzungsbedingungen</a> •
-    <a onclick="openModal('contact')">Kontakt</a>
-  </footer>
-
-  <div id="modal" class="modal" onclick="closeModal()">
-    <div class="modal-content" onclick="event.stopPropagation()">
-      <h2 id="modal-title"></h2>
-      <div id="modal-body"></div>
-      <button class="close-btn" onclick="closeModal()">Schliessen</button>
+    <div>
+      <a href="/datenschutz.html">Datenschutz</a> •
+      <a href="/nutzungsbedingungen.html">Nutzungsbedingungen</a> •
+      <a href="/kontakt.html">Kontakt</a>
     </div>
-  </div>
+    <p class="cookie-line">Hinweis: Zur Optimierung dieser Seite werden Analyse-Cookies genutzt.</p>
+  </footer>
 
   <script>
     (function () {
@@ -282,30 +288,6 @@
         });
       }
     })();
-
-    const texts = {
-      privacy: {
-        title: "Datenschutz",
-        body: "Diese Website erhebt keine personenbezogenen Daten ohne Ihre Zustimmung. Zur Messung grundlegender Zugriffsstatistiken verwenden wir Standard-Analyse-Cookies. Durch Klicken auf den Button werden Sie zu einer externen Kommunikations-App weitergeleitet."
-      },
-      terms: {
-        title: "Nutzungsbedingungen",
-        body: "Die Nutzung dieser Website ist freiwillig. Die Inhalte dienen ausschliesslich der allgemeinen Information und der Weiterleitung zu externen Kommunikationskanälen."
-      },
-      contact: {
-        title: "Kontakt",
-        body: "Bei allgemeinen Fragen erreichen Sie uns unter: kontakt@ninabby.com"
-      }
-    };
-
-    function openModal(type) {
-      document.getElementById("modal-title").innerText = texts[type].title;
-      document.getElementById("modal-body").innerText = texts[type].body;
-      document.getElementById("modal").style.display = "flex";
-    }
-    function closeModal() {
-      document.getElementById("modal").style.display = "none";
-    }
   </script>
 </body>
 </html>
