@@ -8,7 +8,7 @@
   <meta name="description" content="Offizielle Seite von Nina Marie. Einblicke aus meinem Alltag, Autos, Ausflüge und mein direkter Kontakt auf Telegram." />
   <meta property="og:title" content="Nina Marie 🤍" />
   <meta property="og:description" content="20, direkt &amp; privat auf Telegram erreichbar." />
-  <meta property="og:image" content="https://ninabby.com/avatar.jpg" />
+  <meta property="og:image" content="https://ninabby.com/avatar.jpg?v=5" />
   <meta property="og:url" content="https://ninabby.com/ch/" />
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="de_CH" />
@@ -102,6 +102,7 @@
       flex-shrink: 0;
       padding: 2.5px;
       border-radius: 50%;
+      cursor: pointer;
       background: linear-gradient(135deg, rgba(244, 114, 182, 0.85), rgba(56, 189, 248, 0.85));
       box-shadow: 0 6px 22px rgba(244, 114, 182, 0.2);
     }
@@ -426,8 +427,8 @@
 <body>
   <main class="hero-screen">
     <div class="profile-top">
-      <div class="avatar-wrap">
-        <img src="/avatar.jpg?v=2" alt="Nina Marie" class="avatar" width="78" height="78" />
+      <div class="avatar-wrap js-open-photo" data-full="/avatar_full.jpg?v=5" role="button" tabindex="0" aria-label="Profilbild vergrössern">
+        <img src="/avatar.jpg?v=5" alt="Nina Marie" class="avatar" width="78" height="78" />
         <span class="online-dot" aria-hidden="true"></span>
       </div>
       <div class="profile-meta">
@@ -561,9 +562,9 @@
       const lightbox = document.getElementById("lightbox");
       const lightboxImg = document.getElementById("lightbox-img");
       const lightboxClose = document.getElementById("lightbox-close");
-      const momentCards = document.querySelectorAll(".moment-card");
+      const photoTriggers = document.querySelectorAll(".moment-card, .js-open-photo");
 
-      momentCards.forEach(function (card) {
+      photoTriggers.forEach(function (card) {
         card.addEventListener("click", function () {
           const fullSrc = card.getAttribute("data-full");
           if (fullSrc && lightbox && lightboxImg) {
