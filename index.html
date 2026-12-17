@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Nina Marie 🤍 · Persönliches Profil &amp; Direkt-Chat</title>
-  <meta name="description" content="Offizielle Profilseite von Nina Marie — persönliche Einblicke, Autos, Roadtrips und direkter Austausch auf Telegram." />
-  <meta property="og:title" content="Nina Marie 🤍 · Persönliches Profil" />
-  <meta property="og:description" content="20 · Spontan, direkt &amp; privat auf Telegram erreichbar." />
+  <title>Nina Marie (20) | Mein privater Link</title>
+  <meta name="description" content="Offizielle Seite von Nina Marie. Einblicke aus meinem Alltag, Autos, Gym und mein direkter Kontakt auf Telegram." />
+  <meta property="og:title" content="Nina Marie 🤍" />
+  <meta property="og:description" content="20, direkt &amp; privat auf Telegram erreichbar." />
   <meta property="og:image" content="https://ninabby.com/avatar.jpg" />
   <meta property="og:url" content="https://ninabby.com/" />
   <meta property="og:type" content="profile" />
@@ -21,7 +21,7 @@
     "mainEntity": {
       "@type": "Person",
       "name": "Nina Marie",
-      "description": "Lifestyle, Autos, Roadtrips & persönlicher Austausch im DACH-Raum.",
+      "description": "Alltag, Autos, Fitness und persönlicher Kontakt.",
       "image": "https://ninabby.com/avatar.jpg",
       "url": "https://ninabby.com/"
     }
@@ -34,7 +34,7 @@
     // ============================================================
     const META_PIXEL_ID = "";
 
-    // Telegram Business Chat Link ("Hallo Nina 💖" — locks German language trigger in bot & tracks clicks)
+    // Telegram Business Chat Link ("Hallo Nina 💖")
     const DEFAULT_TG_URL = "https://t.me/m/gUmjDSa5NmQ0";
     const TG_LINKS_BY_SRC = {};
 
@@ -65,7 +65,7 @@
     }
     body {
       background:
-        radial-gradient(circle at 50% 0%, rgba(244, 114, 182, 0.12) 0%, rgba(14, 165, 233, 0.06) 36%, rgba(11, 11, 14, 0) 68%),
+        radial-gradient(circle at 50% 0%, rgba(244, 114, 182, 0.13) 0%, rgba(14, 165, 233, 0.06) 38%, rgba(11, 11, 14, 0) 70%),
         #0b0b0e;
       color: #ffffff;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -74,71 +74,90 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: max(16px, env(safe-area-inset-top)) 18px max(22px, env(safe-area-inset-bottom));
+      padding: max(14px, env(safe-area-inset-top)) 16px max(22px, env(safe-area-inset-bottom));
       text-align: center;
       -webkit-font-smoothing: antialiased;
     }
     .hero-screen {
-      max-width: 380px;
+      max-width: 386px;
       width: 100%;
-      min-height: calc(100dvh - 38px);
+      min-height: calc(100dvh - 36px);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 4px 0 14px;
+      padding: 2px 0 12px;
+    }
+    .profile-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      text-align: left;
+      margin-bottom: 13px;
+      padding: 4px 2px;
     }
     .avatar-wrap {
       position: relative;
-      margin-bottom: 10px;
-      padding: 3px;
+      flex-shrink: 0;
+      padding: 2.5px;
       border-radius: 50%;
-      background: linear-gradient(135deg, rgba(244, 114, 182, 0.75), rgba(56, 189, 248, 0.75));
-      box-shadow: 0 8px 28px rgba(244, 114, 182, 0.18);
+      background: linear-gradient(135deg, rgba(244, 114, 182, 0.85), rgba(56, 189, 248, 0.85));
+      box-shadow: 0 6px 22px rgba(244, 114, 182, 0.2);
     }
     .avatar {
-      width: 112px;
-      height: 112px;
+      width: 78px;
+      height: 78px;
       border-radius: 50%;
       object-fit: cover;
-      border: 3px solid #0b0b0e;
+      border: 2.5px solid #0b0b0e;
       display: block;
     }
     .online-dot {
       position: absolute;
-      bottom: 6px;
-      right: 6px;
-      width: 18px;
-      height: 18px;
+      bottom: 4px;
+      right: 4px;
+      width: 15px;
+      height: 15px;
       border-radius: 50%;
       background-color: #22c55e;
-      border: 3px solid #0b0b0e;
+      border: 2.5px solid #0b0b0e;
       box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.65);
       animation: pulse-green 2.2s infinite;
     }
     @keyframes pulse-green {
       0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.65); }
-      70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+      70% { box-shadow: 0 0 0 7px rgba(34, 197, 94, 0); }
       100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
     }
+    .profile-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .name-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
     h1 {
-      font-size: 23px;
+      font-size: 21px;
       font-weight: 750;
       letter-spacing: -0.015em;
-      margin-bottom: 6px;
     }
     .status-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 12px;
+      gap: 5px;
+      font-size: 11.5px;
       font-weight: 600;
       color: #4ade80;
-      background: rgba(34, 197, 94, 0.12);
+      background: rgba(34, 197, 94, 0.13);
       border: 1px solid rgba(34, 197, 94, 0.28);
-      padding: 4px 11px;
+      padding: 2.5px 9px;
       border-radius: 999px;
-      margin-bottom: 8px;
     }
     .status-pill-dot {
       width: 6px;
@@ -147,13 +166,12 @@
       background-color: #22c55e;
     }
     .bio {
-      font-size: 13.5px;
-      line-height: 1.4;
+      font-size: 13.2px;
+      line-height: 1.38;
       color: #d4d4dc;
-      margin-bottom: 12px;
     }
 
-    /* 3-Photo Moments Strip */
+    /* Larger, Tightly-Framed 3-Photo Showcase */
     .moments-grid {
       width: 100%;
       display: grid;
@@ -163,18 +181,19 @@
     }
     .moment-card {
       position: relative;
-      aspect-ratio: 4 / 5;
-      border-radius: 13px;
+      aspect-ratio: 3 / 4.2;
+      border-radius: 14px;
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.13);
       background: #16161b;
       cursor: pointer;
       padding: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
       transition: transform 0.16s ease, border-color 0.16s ease;
     }
     .moment-card:hover {
       transform: translateY(-2px);
-      border-color: rgba(244, 114, 182, 0.45);
+      border-color: rgba(244, 114, 182, 0.5);
     }
     .moment-card:active {
       transform: scale(0.98);
@@ -183,31 +202,53 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: 50% 20%;
       display: block;
+    }
+    .moment-card::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 44%;
+      background: linear-gradient(to top, rgba(8, 8, 11, 0.72), rgba(8, 8, 11, 0));
+      pointer-events: none;
+    }
+    .moment-zoom {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(11, 11, 14, 0.52);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.14);
     }
     .moment-tag {
       position: absolute;
-      left: 6px;
-      bottom: 6px;
-      font-size: 10.5px;
+      z-index: 2;
+      left: 7px;
+      bottom: 7px;
+      font-size: 11px;
       font-weight: 600;
       color: #ffffff;
-      background: rgba(11, 11, 14, 0.62);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-      padding: 2px 7px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
     }
 
-    /* Personal DM Voice Bubble */
+    /* Natural Human Chat Note */
     .dm-bubble {
       width: 100%;
       text-align: left;
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.03));
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 16px;
-      padding: 11px 13px;
+      padding: 12px 14px;
       margin-bottom: 13px;
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
     }
@@ -215,21 +256,18 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
       font-size: 11.5px;
       color: #a1a1aa;
     }
     .dm-sender {
       font-weight: 650;
       color: #f4f4f6;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
     }
     .dm-text {
-      font-size: 13.2px;
-      line-height: 1.42;
-      color: #e4e4eb;
+      font-size: 13.5px;
+      line-height: 1.44;
+      color: #ececf2;
     }
 
     /* High-Contrast Telegram CTA */
@@ -253,8 +291,8 @@
       touch-action: manipulation;
       background: linear-gradient(135deg, #0088cc 0%, #00a3f5 100%);
       color: #ffffff;
-      box-shadow: 0 8px 28px rgba(0, 150, 230, 0.42);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 8px 28px rgba(0, 150, 230, 0.44);
+      border: 1px solid rgba(255, 255, 255, 0.18);
       transition: transform 0.14s ease, box-shadow 0.14s ease;
     }
     .cta-btn:hover {
@@ -278,8 +316,8 @@
       flex-shrink: 0;
     }
     .btn-sub {
-      font-size: 12px;
-      color: rgba(255, 255, 255, 0.88);
+      font-size: 12.2px;
+      color: rgba(255, 255, 255, 0.9);
     }
     .trust-micro {
       margin-top: 8px;
@@ -287,9 +325,9 @@
       color: #8e8e98;
     }
 
-    /* Below-the-fold Creator Context (Anti-Thin-Bridge + Trust for Scroll Visitors) */
+    /* Below-the-fold Natural Context */
     .more-section {
-      max-width: 380px;
+      max-width: 386px;
       width: 100%;
       margin-top: 18px;
       padding-top: 20px;
@@ -319,13 +357,13 @@
       margin-bottom: 4px;
     }
     .info-card p {
-      font-size: 12.5px;
+      font-size: 12.6px;
       line-height: 1.5;
-      color: #a1a1aa;
+      color: #a7a7b0;
     }
 
     footer {
-      max-width: 380px;
+      max-width: 386px;
       width: 100%;
       font-size: 12px;
       color: #6b6b74;
@@ -347,12 +385,12 @@
       margin-top: 4px;
     }
 
-    /* Clean Lightbox Modal for Tapping Photos */
+    /* Full-Screen Photo Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
       z-index: 50;
-      background: rgba(7, 7, 10, 0.9);
+      background: rgba(7, 7, 10, 0.92);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       display: none;
@@ -381,57 +419,65 @@
       justify-content: center;
     }
     .lightbox-img {
-      max-width: 350px;
+      max-width: 356px;
       width: 100%;
-      max-height: 66dvh;
+      max-height: 67dvh;
       object-fit: cover;
       border-radius: 18px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       margin-bottom: 14px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
     }
     .lightbox-cta-wrap {
-      max-width: 350px;
+      max-width: 356px;
       width: 100%;
     }
   </style>
 </head>
 <body>
   <main class="hero-screen">
-    <div class="avatar-wrap">
-      <img src="/avatar.jpg?v=2" alt="Nina Marie Profilbild" class="avatar" width="112" height="112" />
-      <span class="online-dot" aria-hidden="true"></span>
+    <div class="profile-top">
+      <div class="avatar-wrap">
+        <img src="/avatar.jpg?v=2" alt="Nina Marie" class="avatar" width="78" height="78" />
+        <span class="online-dot" aria-hidden="true"></span>
+      </div>
+      <div class="profile-meta">
+        <div class="name-row">
+          <h1>Nina Marie 🤍</h1>
+          <div class="status-pill">
+            <span class="status-pill-dot"></span>
+            <span>gerade online</span>
+          </div>
+        </div>
+        <p class="bio">20, liebe Autos, guten Kaffee &amp; ehrliche Chats ✨</p>
+      </div>
     </div>
 
-    <h1>Nina Marie 🤍</h1>
-    <div class="status-pill">
-      <span class="status-pill-dot"></span>
-      <span>Gerade online · antwortet selbst</span>
-    </div>
-    <p class="bio">20 · Nachtfahrten, gute Vibes &amp; lieber direkt als Smalltalk ✨</p>
-
-    <div class="moments-grid" aria-label="Einblicke">
-      <button type="button" class="moment-card" data-full="/m1.jpg" aria-label="Foto Zuhause ansehen">
-        <img src="/m1.jpg" alt="Nina Marie Spiegel-Selfie" loading="eager" />
-        <span class="moment-tag">Zuhause 🤍</span>
+    <div class="moments-grid" aria-label="Fotos von Nina">
+      <button type="button" class="moment-card" data-full="/m1_full.jpg" aria-label="Foto Sonntag ansehen">
+        <img src="/m1.jpg?v=3" alt="Nina zuhause mit Kaffee" loading="eager" />
+        <span class="moment-zoom" aria-hidden="true">⤢</span>
+        <span class="moment-tag">sonntag ☕</span>
       </button>
-      <button type="button" class="moment-card" data-full="/m2.jpg" aria-label="Foto Abends ansehen">
-        <img src="/m2.jpg" alt="Nina Marie am Abend" loading="eager" />
-        <span class="moment-tag">Abends ✨</span>
+      <button type="button" class="moment-card" data-full="/m2_full.jpg" aria-label="Foto Gym ansehen">
+        <img src="/m2.jpg?v=3" alt="Nina im Gym" loading="eager" />
+        <span class="moment-zoom" aria-hidden="true">⤢</span>
+        <span class="moment-tag">gym 🤍</span>
       </button>
-      <button type="button" class="moment-card" data-full="/m3.jpg" aria-label="Foto Unterwegs ansehen">
-        <img src="/m3.jpg" alt="Nina Marie im Auto" loading="eager" />
-        <span class="moment-tag">Unterwegs 🚗</span>
+      <button type="button" class="moment-card" data-full="/m3_full.jpg" aria-label="Foto Unterwegs ansehen">
+        <img src="/m3.jpg?v=3" alt="Nina unterwegs in der Stadt" loading="eager" />
+        <span class="moment-zoom" aria-hidden="true">⤢</span>
+        <span class="moment-tag">unterwegs ✨</span>
       </button>
     </div>
 
     <div class="dm-bubble">
       <div class="dm-header">
-        <span class="dm-sender">💌 Nachricht von Nina</span>
-        <span>gerade eben</span>
+        <span class="dm-sender">💌 kurze nachricht von mir</span>
+        <span>vor kurzem</span>
       </div>
       <p class="dm-text">
-        „Auf Insta gehen Nachrichten bei mir leider komplett unter… Schreib mir einfach kurz auf Telegram – da bin ich privat online &amp; antworte dir selbst 😊“
+        Hey du 😊 auf Insta gehen Nachrichten bei mir leider total unter, weil fast alles in den Anfragen landet. Schreib mir einfach direkt auf Telegram, da seh ich es sofort auf dem Handy und antworte dir persönlich 🤍
       </p>
     </div>
 
@@ -446,27 +492,27 @@
           <svg class="tg-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M21.6 4.2L2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 11.1-7c.5-.3 1-.1.6.2l-9 8.1-.3 4.9c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8L22.8 5.4c.3-1.2-.5-1.7-1.2-1.2z" fill="currentColor"/>
           </svg>
-          <span>Jetzt auf Telegram schreiben</span>
+          <span>Schreib mir auf Telegram</span>
         </span>
-        <span class="btn-sub">Antwortet persönlich · meist in wenigen Minuten</span>
+        <span class="btn-sub">Antwortet persönlich in ein paar Minuten</span>
       </a>
-      <p class="trust-micro">Öffnet direkt in der Telegram-App · Kostenlos &amp; privat</p>
+      <p class="trust-micro">Öffnet direkt den Chat in der Telegram App</p>
     </div>
   </main>
 
   <section class="more-section" aria-label="Über Nina Marie">
-    <p class="more-heading">Mehr über mich ✨</p>
+    <p class="more-heading">Ein bisschen was über mich ✨</p>
     <article class="info-card">
-      <h2>🌙 Spontan &amp; direkt</h2>
-      <p>Ich bin 20, liebe späte Nachtfahrten mit guter Musik, spontane Roadtrips durch den DACH-Raum und entspannte Abende ohne Drama. Ich mag Menschen mit Humor, die ehrlich und direkt sind.</p>
+      <h2>Wer ich bin 🤍</h2>
+      <p>Ich bin Nina, 20 Jahre alt. Wenn ich nicht gerade mit einem Kaffee entspanne, bin ich meistens im Gym oder abends mit guter Musik im Auto unterwegs. Ich mag Leute mit Humor, die einfach locker und direkt schreiben können.</p>
     </article>
     <article class="info-card">
-      <h2>💬 Warum Telegram statt Social-DMs?</h2>
-      <p>Auf Social Media landen fast alle Nachrichten im versteckten Anfrage-Ordner. Auf Telegram sehe ich deine Nachricht sofort auf dem Handy und kann dir entspannt &amp; persönlich zurückschreiben.</p>
+      <h2>Warum ich lieber auf Telegram schreibe 💬</h2>
+      <p>Auf Instagram und Facebook verschwinden fast alle Nachrichten im versteckten Ordner. Auf Telegram ist es viel entspannter, ohne nervigen Algorithmus, und ich kann dir dort ganz normal privat antworten.</p>
     </article>
     <article class="info-card">
-      <h2>🚗 Alltag &amp; private Einblicke</h2>
-      <p>Zwischen Autos, Kaffee-Stopps und ruhigen Abenden zuhause teile ich dort auch spontane Momente aus meinem Alltag, die nicht in meinen öffentlichen Feed kommen.</p>
+      <h2>Was ich dort teile ✨</h2>
+      <p>Neben ganz normalen Chats schicke ich dort ab und zu auch spontane Eindrücke aus meinem Alltag, die ich nicht öffentlich poste.</p>
     </article>
   </section>
 
@@ -479,9 +525,9 @@
     <p class="cookie-line">Hinweis: Zur Optimierung dieser Seite werden Analyse-Cookies genutzt.</p>
   </footer>
 
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Foto-Vorschau">
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Foto Vorschau">
     <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Schliessen">✕</button>
-    <img id="lightbox-img" class="lightbox-img" src="/m1.jpg" alt="Nina Marie Vorschau" />
+    <img id="lightbox-img" class="lightbox-img" src="/m1_full.jpg" alt="Nina Marie Foto" />
     <div class="lightbox-cta-wrap">
       <a
         id="btn-dm-modal"
@@ -493,9 +539,9 @@
           <svg class="tg-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M21.6 4.2L2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 11.1-7c.5-.3 1-.1.6.2l-9 8.1-.3 4.9c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8L22.8 5.4c.3-1.2-.5-1.7-1.2-1.2z" fill="currentColor"/>
           </svg>
-          <span>Nina auf Telegram schreiben</span>
+          <span>Schreib mir auf Telegram</span>
         </span>
-        <span class="btn-sub">Gerade online · Antwortet persönlich</span>
+        <span class="btn-sub">Gerade online, antworte dir persönlich</span>
       </a>
     </div>
   </div>
@@ -520,7 +566,6 @@
       const ctaButtons = document.querySelectorAll(".js-tg-cta");
       ctaButtons.forEach(function (btn) {
         btn.href = dmUrl;
-        // No preventDefault(): preserves 1-tap iOS Universal Link direct jump into Telegram app
         btn.addEventListener("click", trackLeadNative);
       });
 
