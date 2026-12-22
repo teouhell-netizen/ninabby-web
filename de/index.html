@@ -8,14 +8,14 @@
   <meta name="description" content="20 · Autos, guter Kaffee &amp; echte Gespräche" />
   <meta property="og:title" content="Nina Marie" />
   <meta property="og:description" content="20 · Autos, guter Kaffee &amp; echte Gespräche" />
-  <meta property="og:image" content="https://ninabby.com/avatar.jpg?v=5" />
+  <meta property="og:image" content="https://ninabby.com/img/kuhinja-full.webp" />
   <meta property="og:url" content="https://ninabby.com/de/" />
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="de_DE" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Nina Marie" />
   <meta name="twitter:description" content="20 · Autos, guter Kaffee &amp; echte Gespräche" />
-  <meta name="twitter:image" content="https://ninabby.com/avatar.jpg?v=5" />
+  <meta name="twitter:image" content="https://ninabby.com/img/kuhinja-full.webp" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤍</text></svg>" />
 
   <script>
@@ -126,13 +126,13 @@
     .moments-grid {
       width: 100%;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 8px;
     }
     .moment-card {
       position: relative;
       width: 100%;
-      height: clamp(134px, 23.5dvh, 178px);
+      height: clamp(150px, 35dvh, 300px);
       border-radius: 13px;
       overflow: hidden;
       border: 1px solid rgba(0, 0, 0, 0.06);
@@ -148,7 +148,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: 50% 20%;
+      object-position: 50% 12%;
       display: block;
     }
     .moment-card::after {
@@ -209,17 +209,17 @@
       border-radius: 15px;
       cursor: pointer;
       touch-action: manipulation;
-      background: #229ED9;
+      background: #1583BC;
       color: #FFFFFF;
       box-shadow: 0 6px 20px rgba(34, 158, 217, 0.28);
       transition: background-color 0.14s ease, transform 0.12s ease;
     }
     .cta-btn:hover {
-      background: #1D93CC;
+      background: #1176AA;
     }
     .cta-btn:active {
       transform: scale(0.985);
-      background: #1987BD;
+      background: #0E6896;
     }
     .btn-title-row {
       display: inline-flex;
@@ -242,6 +242,12 @@
       margin-top: 7px;
       font-size: 11.5px;
       color: #8A8A8A;
+      text-align: center;
+    }
+    .ai-note {
+      margin-top: 4px;
+      font-size: 11.5px;
+      color: #6F6A62;
       text-align: center;
     }
     .legal-links {
@@ -388,7 +394,6 @@
     <div class="profile-top">
       <div class="avatar-wrap js-open-photo" data-full="/avatar_full.jpg?v=5" role="button" tabindex="0" aria-label="Profilbild ansehen">
         <img src="/avatar.jpg?v=5" alt="Nina Marie" class="avatar" width="76" height="76" />
-        <span class="online-dot" aria-hidden="true"></span>
       </div>
       <div class="profile-meta">
         <h1>Nina Marie</h1>
@@ -397,17 +402,13 @@
     </div>
 
     <div class="moments-grid" aria-label="Fotos von Nina">
-      <button type="button" class="moment-card" data-full="/m1_full.jpg?v=4" aria-label="Foto Zuhause ansehen">
-        <img src="/m1.jpg?v=4" alt="Nina zuhause" loading="eager" />
-        <span class="moment-tag">zuhause 🤍</span>
+      <button type="button" class="moment-card" data-full="/img/pivo-full.webp" aria-label="Nina: wochenende">
+        <img src="/img/pivo.webp" alt="Nina: wochenende" loading="eager" />
+        <span class="moment-tag">wochenende 🍻</span>
       </button>
-      <button type="button" class="moment-card" data-full="/m2_full.jpg?v=4" aria-label="Foto Unterwegs ansehen">
-        <img src="/m2.jpg?v=4" alt="Nina unterwegs" loading="eager" />
-        <span class="moment-tag">unterwegs 🍻</span>
-      </button>
-      <button type="button" class="moment-card" data-full="/m3_full.jpg?v=4" aria-label="Foto Sonntag ansehen">
-        <img src="/m3.jpg?v=4" alt="Nina am Sonntag" loading="eager" />
-        <span class="moment-tag">sonntag ✨</span>
+      <button type="button" class="moment-card" data-full="/img/kuhinja-full.webp" aria-label="Nina: backen">
+        <img src="/img/kuhinja.webp" alt="Nina: backen" loading="eager" />
+        <span class="moment-tag">backen 🍪</span>
       </button>
     </div>
 
@@ -416,7 +417,7 @@
         <span>💌 kurze nachricht von mir</span>
       </div>
       <p class="dm-text">
-        Hey 😊 schön, dass du hier bist! Auf Social Media gehen Nachrichten bei mir leider schnell unter, schreib mir einfach kurz auf Telegram, da seh ich es sofort am Handy und antworte dir persönlich (auch gern per Sprachnachricht) 🤍
+        Hey 😊 schön, dass du hier bist! Auf Social Media gehen Nachrichten bei mir leider schnell unter, schreib mir lieber kurz auf Telegram. Wie war dein Tag? 🤍
       </p>
     </div>
 
@@ -433,7 +434,7 @@
           </svg>
           <span>Schreib mir auf Telegram</span>
         </span>
-        <span class="btn-sub">Antwortet persönlich in ein paar Minuten</span>
+        <span class="btn-sub">Chat kostenlos starten</span>
       </a>
       <p class="trust-micro">Öffnet direkt den Chat in der Telegram App</p>
       <div class="legal-links" aria-label="Rechtliches">
@@ -441,12 +442,13 @@
         <span>·</span>
         <button type="button" class="legal-link-btn" data-legal="datenschutz">Datenschutz</button>
       </div>
+      <p class="ai-note">Chat &amp; Fotos mit KI erstellt</p>
     </div>
   </main>
 
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Foto Vorschau">
     <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Schliessen">×</button>
-    <img id="lightbox-img" class="lightbox-img" src="/m1_full.jpg?v=4" alt="Nina Marie Foto" />
+    <img id="lightbox-img" class="lightbox-img" src="/img/pivo-full.webp" alt="Nina Marie Foto" />
     <div class="lightbox-cta-wrap">
       <a
         id="btn-dm-modal"
@@ -460,7 +462,7 @@
           </svg>
           <span>Schreib mir auf Telegram</span>
         </span>
-        <span class="btn-sub">Antwortet persönlich in ein paar Minuten</span>
+        <span class="btn-sub">Chat kostenlos starten</span>
       </a>
     </div>
   </div>

@@ -8,14 +8,14 @@
   <meta name="description" content="20 · Europe · cars, good coffee &amp; real late-night chats" />
   <meta property="og:title" content="Nina Marie" />
   <meta property="og:description" content="20 · Europe · cars, good coffee &amp; real late-night chats" />
-  <meta property="og:image" content="https://ninabby.com/avatar.jpg?v=5" />
+  <meta property="og:image" content="https://ninabby.com/img/kuhinja-full.webp" />
   <meta property="og:url" content="https://ninabby.com/en/" />
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Nina Marie" />
   <meta name="twitter:description" content="20 · Europe · cars, good coffee &amp; real late-night chats" />
-  <meta name="twitter:image" content="https://ninabby.com/avatar.jpg?v=5" />
+  <meta name="twitter:image" content="https://ninabby.com/img/kuhinja-full.webp" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤍</text></svg>" />
 
   <script>
@@ -171,13 +171,13 @@
     .moments-grid {
       width: 100%;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 8px;
     }
     .moment-card {
       position: relative;
       width: 100%;
-      height: clamp(132px, 23dvh, 176px);
+      height: clamp(150px, 35dvh, 300px);
       border-radius: 13px;
       overflow: hidden;
       border: 1px solid rgba(0, 0, 0, 0.06);
@@ -193,7 +193,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: 50% 20%;
+      object-position: 50% 12%;
       display: block;
     }
     .moment-card::after {
@@ -259,17 +259,17 @@
       border-radius: 15px;
       cursor: pointer;
       touch-action: manipulation;
-      background: #229ED9;
+      background: #1583BC;
       color: #FFFFFF;
       box-shadow: 0 6px 20px rgba(34, 158, 217, 0.28);
       transition: background-color 0.14s ease, transform 0.12s ease;
     }
     .cta-btn:hover {
-      background: #1D93CC;
+      background: #1176AA;
     }
     .cta-btn:active {
       transform: scale(0.985);
-      background: #1987BD;
+      background: #0E6896;
     }
     .btn-title-row {
       display: inline-flex;
@@ -292,6 +292,12 @@
       margin-top: 7px;
       font-size: 11.5px;
       color: #787878;
+      text-align: center;
+    }
+    .ai-note {
+      margin-top: 4px;
+      font-size: 11.5px;
+      color: #6F6A62;
       text-align: center;
     }
     .legal-links {
@@ -442,32 +448,23 @@
     <div class="profile-top">
       <div class="avatar-wrap js-open-photo" data-full="/avatar_full.jpg?v=5" role="button" tabindex="0" aria-label="View profile photo">
         <img src="/avatar.jpg?v=5" alt="Nina Marie" class="avatar" width="76" height="76" />
-        <span class="online-dot" aria-hidden="true"></span>
       </div>
       <div class="profile-meta">
         <div class="name-row">
           <h1>Nina Marie</h1>
-          <svg class="verified-badge" viewBox="0 0 24 24" fill="currentColor" aria-label="Verified Creator">
-            <path d="M12 2l2.4 1.8 3-.3 1.1 2.8 2.8 1.1-.3 3L22.8 12 21 14.4l.3 3-2.8 1.1-1.1 2.8-3-.3L12 22.8 9.6 21l-3 .3-1.1-2.8-2.8-1.1.3-3L1.2 12 3 9.6l-.3-3 2.8-1.1 1.1-2.8 3 .3L12 2zm-1.2 13.6l6-6-1.4-1.4-4.6 4.6-2.2-2.2-1.4 1.4 3.6 3.6z"/>
-          </svg>
-          <span class="live-pill"><span class="live-pill-dot"></span><span id="eu-time-pill">Online now</span></span>
         </div>
         <p class="bio">20 · Europe · cars, good coffee &amp; real chats ✨</p>
       </div>
     </div>
 
     <div class="moments-grid" aria-label="Photos of Nina">
-      <button type="button" class="moment-card" data-full="/m1_full.jpg?v=4" aria-label="View photo at home">
-        <img src="/m1.jpg?v=4" alt="Nina at home" loading="eager" />
-        <span class="moment-tag">at home 🤍</span>
-      </button>
-      <button type="button" class="moment-card" data-full="/m2_full.jpg?v=4" aria-label="View weekend photo">
-        <img src="/m2.jpg?v=4" alt="Nina out on weekend" loading="eager" />
+      <button type="button" class="moment-card" data-full="/img/pivo-full.webp" aria-label="Nina: weekend">
+        <img src="/img/pivo.webp" alt="Nina: weekend" loading="eager" />
         <span class="moment-tag">weekend 🍻</span>
       </button>
-      <button type="button" class="moment-card" data-full="/m3_full.jpg?v=4" aria-label="View Sunday photo">
-        <img src="/m3.jpg?v=4" alt="Nina cozy Sunday" loading="eager" />
-        <span class="moment-tag">cozy sunday ✨</span>
+      <button type="button" class="moment-card" data-full="/img/kuhinja-full.webp" aria-label="Nina: baking">
+        <img src="/img/kuhinja.webp" alt="Nina: baking" loading="eager" />
+        <span class="moment-tag">baking 🍪</span>
       </button>
     </div>
 
@@ -476,7 +473,7 @@
         <span>💌 quick note from me</span>
       </div>
       <p class="dm-text">
-        Hey 😊 glad you found my personal page! My DMs on social apps get buried or filtered super fast. Just shoot me a message on Telegram, it pops up right on my phone and I reply personally (voice notes too) 🤍
+        Hey 😊 glad you found my page! My DMs on social apps get buried super fast, so just shoot me a message on Telegram. How was your day? 🤍
       </p>
     </div>
 
@@ -493,7 +490,7 @@
           </svg>
           <span>Message me on Telegram</span>
         </span>
-        <span class="btn-sub">Replies personally from my phone</span>
+        <span class="btn-sub">Start chatting for free</span>
       </a>
       <p class="trust-micro">Opens direct 1-on-1 chat (@ninaakrapovic) · Free to message</p>
       <div class="legal-links" aria-label="Legal">
@@ -501,13 +498,14 @@
         <span>·</span>
         <button type="button" class="legal-link-btn" data-legal="privacy">Privacy</button>
       </div>
+      <p class="ai-note">Chat &amp; photos made with AI</p>
     </div>
   </main>
 
   <!-- Photo Preview Lightbox -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
     <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close">×</button>
-    <img id="lightbox-img" class="lightbox-img" src="/m1_full.jpg?v=4" alt="Nina Marie Photo" />
+    <img id="lightbox-img" class="lightbox-img" src="/img/pivo-full.webp" alt="Nina Marie Photo" />
     <div class="lightbox-cta-wrap">
       <a
         id="btn-dm-modal"
@@ -521,7 +519,7 @@
           </svg>
           <span>Message me on Telegram</span>
         </span>
-        <span class="btn-sub">Replies personally from my phone</span>
+        <span class="btn-sub">Start chatting for free</span>
       </a>
     </div>
   </div>
@@ -539,19 +537,6 @@
 
   <script>
     (function () {
-      // Live Europe local time micro-proof (matches Nina's real CET/CEST rhythm inside Telegram)
-      try {
-        const pillEl = document.getElementById("eu-time-pill");
-        if (pillEl && typeof Intl !== "undefined" && Intl.DateTimeFormat) {
-          const euTime = new Intl.DateTimeFormat("en-US", {
-            timeZone: "Europe/Ljubljana",
-            hour: "numeric",
-            minute: "2-digit"
-          }).format(new Date());
-          pillEl.textContent = "Online · " + euTime + " my time";
-        }
-      } catch (err) {}
-
       const params = new URLSearchParams(window.location.search);
       const rawSrc = (params.get("src") || params.get("ad") || "").trim().toLowerCase();
       const activeSrc = rawSrc || "en_default";
